@@ -19,7 +19,6 @@ Python, FFmpeg and video: turning repetitive editing work into one command.
 ## Currently
 
 - Shipping creator tools for Urdu/Hindi short-form video
-- Running **Motion 60** (YouTube) and **Naqsha 60** (TikTok)
 - Interested in caption systems, map visualisation and programmatic video
 
 Issues and pull requests are welcome — especially from creators working in
